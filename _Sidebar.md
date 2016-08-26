@@ -1,1 +1,1 @@
-[/team]
+[team-page](team-page)
